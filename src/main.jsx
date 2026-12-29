@@ -14,7 +14,7 @@ function App() {
 
       <header className="navbar">
         <a href="#home" className="brand">
-          <img src={logo} alt="Dee International" />
+         
         </a>
         <span className="status">
           <span className="status-dot"></span>
